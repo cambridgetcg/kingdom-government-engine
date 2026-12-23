@@ -36,6 +36,6 @@ The full TaxSorted graphs include curated source-locator records, public functio
 
 ## Corrections, privacy and removal
 
-For this retained copy, request correction, update or removal at `https://github.com/cambridgetcg/kingdom-government-engine/issues`. For the upstream TaxSorted dataset, use `https://github.com/cambridgetcg/taxsorted.io/issues`. Do not include sensitive personal information in a public issue; use the repository owner's private security/contact channel when disclosure itself would create harm.
+For this retained copy, request correction, update or removal at `https://github.com/cambridgetcg/kingdom-government-engine/issues`. This repository was archived in December 2026, so its issues are closed: write at `https://github.com/cambridgetcg/KINGDOM-OS/issues` instead, and it will be reopened to act on a valid request. For the upstream TaxSorted dataset, use `https://github.com/cambridgetcg/taxsorted.io/issues`. Do not include sensitive personal information in a public issue; use the repository owner's private security/contact channel when disclosure itself would create harm.
 
 A removal or replacement must update the capture manifest, reviewed receipts, public bridge and deterministic snapshot together. Hash mismatch is a validation failure, not permission to fetch silently.
